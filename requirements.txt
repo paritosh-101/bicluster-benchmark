@@ -1,0 +1,10 @@
+# Python 3.11; versions used for the paper
+numpy==1.26.3
+scipy==1.14.0
+pandas==2.2.2
+scikit-learn==1.5.1
+goatools==1.6.7
+statsmodels==0.15.0
+munkres==2.0.0
+matplotlib
+pytest==9.1.1

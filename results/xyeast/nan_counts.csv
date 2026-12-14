@@ -1,0 +1,17 @@
+source,index,n,n_nan
+algorithm,asr,2941,717
+algorithm,avg_smsr,2941,1277
+algorithm,avg_var,2941,717
+algorithm,avg_acv,2941,717
+algorithm,avg_aspr,2941,717
+algorithm,avg_ve,2941,717
+algorithm,avg_ve_t,2941,717
+algorithm,nsr_ratio_of_sums,2941,1060
+algorithm,nve_ratio_of_sums,2941,1060
+algorithm,nve_cov_g0.5,2941,1060
+algorithm,coverage,2941,168
+algorithm,r2_adj,2941,176
+algorithm,mean_area,2941,717
+algorithm,random,2941,168
+algorithm,ovl,2941,1060
+algorithm,n_valid,2941,0

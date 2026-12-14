@@ -1,0 +1,6 @@
+criterion,statistic,pass
+G1,"one-sided Wilcoxon p = 1, n = 320, n_nan = 0",False
+G2,mean delta > 0 in 5 of 16 scenarios,False
+G3,"algorithm subset: two-sided p = 1.23e-49, median delta = -0.423",False
+G4,"top-1 hit NVE = 0.006, AvgVE = 0.000",True
+GATE,all of G1-G4,False

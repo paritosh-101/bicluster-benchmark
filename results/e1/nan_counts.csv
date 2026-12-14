@@ -1,0 +1,11 @@
+algo,n_candidates,n_invalid_biclusters,n_errors,asr,avg_ve,avg_ve_t,nve_ratio_of_sums,nve_mean_of_ratios,nve_size_weighted_mean,nve_t_ratio_of_sums,nve_t_mean_of_ratios,nve_t_size_weighted_mean,nsr_ratio_of_sums,nsr_mean_of_ratios,nsr_size_weighted_mean,nve_cov_g0.25,nve_cov_g0.5,nve_cov_g1.0,nve_r2
+BiMax,840,0,0,307,307,307,456,456,456,456,456,456,456,456,456,456,456,456,456
+CCA,2520,112,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1
+LAS,840,819,0,2,2,2,160,160,160,160,160,160,160,160,160,160,160,160,160
+Plaid,840,1040,0,71,71,71,266,266,266,266,266,266,266,266,266,266,266,266,266
+QUBIC,1680,536,0,0,0,0,5,5,5,5,5,5,5,5,5,5,5,5,5
+SpectralBiclustering,840,8599,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SpectralCoclustering,840,1344,0,1,1,1,54,54,54,54,54,54,54,54,54,54,54,54,54
+corruption,7680,804,0,5,5,5,161,161,161,161,161,161,161,161,161,161,161,161,161
+truth,320,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+xMOTIFs,840,118,0,0,0,0,67,67,67,67,67,67,67,67,67,67,67,67,67

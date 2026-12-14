@@ -1,0 +1,17 @@
+{
+ "scenarios": ["S1", "S2", "S3", "S3b", "S4", "S5", "S6", "S7", "S8", "S9",
+               "S10_c0.00", "S10_c0.50", "S10_c0.80", "S10_c0.95", "S10_c1.00", "S11"],
+ "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+ "candidates": {
+  "truth": 1,
+  "corruptions": "10 corruptions, severities {0.10, 0.25, 0.50} where graded: 24 per set",
+  "algorithms": "K in {K*-2, K*, K*+2}, K >= 2; algorithm seed = set seed"
+ },
+ "pool_windows": {"CCA": "msr_factor in {1.0, 0.5, 2.0}", "LAS": "default", "Plaid": "default",
+                  "xMOTIFs": "default, 10 equal-width levels", "SpectralBiclustering": "n_clusters = K, all K^2 blocks",
+                  "SpectralCoclustering": "n_clusters = K"},
+ "pool_wsl": {"QUBIC": "consistency in {0.95, 0.85}", "BiMax": "row mean + 1 sd binarisation, min 3x3"},
+ "dropped": {"BCCA": "DEV-2", "RInClose": "I15", "FABIA": "I11"},
+ "runs": ["e1a", "e1b_algo_py1", "e1b_algo_py2", "e1b_algo_wsl", "e1b_metrics"],
+ "aggregation": "experiments/e1/aggregate.py, choices in DECISIONS.md I17"
+}

@@ -1,0 +1,21 @@
+{
+ "prereg": "PREREG.md (approved 2026-10-25, sha256 (16) e04852e5ed81670a), Sections 2 to 6",
+ "conditions": {
+  "D2": {"scenarios": "synthetic.GROUND_TRUTH (16)", "seeds": "20..39", "sets": 320},
+  "D3": {"scenarios": "synthetic.D3_SCENARIOS without *_o10 (22)", "seeds": "20..29", "sets": 220},
+  "D4": {"scenarios": "synthetic.D4_SCENARIOS (6)", "seeds": "20..29", "sets": 60}
+ },
+ "candidates": {
+  "truth": 1,
+  "corruptions": "corruptions.all_corruptions, 24 per set, corruption seed as in E1",
+  "algorithms": "K in {K*-2, K*, K*+2}, K >= 2; algorithm seed = set seed; ISA once per set (no K)"
+ },
+ "pool_python_binaries": "algorithms.config_grid filtered to experiments/e1/common.POOL (as E1)",
+ "pool_r": {"ISA": "isa2::isa(x), all biclusters", "FABIA": "fabia(x, p = K)", "BCPlaid": "max.layers = K",
+            "UniBic": "nbic = K"},
+ "timeout_s": 600,
+ "failed_call": "error set, no biclusters; all indices NaN in the metric record (PREREG 4)",
+ "indices": "experiments/e1/common.indices + experiments/d1x/metrics.new_indices (random key '<set>|<source>|<cand>') + external.scores",
+ "stages": ["experiments.xsyn.algos (solutions)", "experiments.xsyn.metrics (records)"],
+ "aggregation": "Session 4"
+}
