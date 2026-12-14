@@ -1,6 +1,6 @@
-# Internal quality indices for biclustering: a benchmark against known ground truth
+<!-- # Internal quality indices for biclustering: a benchmark against known ground truth -->
 
-Code, analysis plan and result tables for the paper
+<!-- Code, analysis plan and result tables for the paper -->
 
 <!-- > P. Tiwari, I. N. Kumar, J. C. Bezdek, and P. Rathore, "Internal Quality Indices for Biclustering:
 > A Benchmark Against Known Ground Truth," submitted to *IEEE Transactions on Computational Biology
