@@ -2,9 +2,9 @@
 
 Code, analysis plan and result tables for the paper
 
-> P. Tiwari, I. N. Kumar, J. C. Bezdek, and P. Rathore, "Internal Quality Indices for Biclustering:
+<!-- > P. Tiwari, I. N. Kumar, J. C. Bezdek, and P. Rathore, "Internal Quality Indices for Biclustering:
 > A Benchmark Against Known Ground Truth," submitted to *IEEE Transactions on Computational Biology
-> and Bioinformatics*.
+> and Bioinformatics*. -->
 
 The benchmark scores the planted truth, 24 controlled corruptions of it and the outputs of 12
 biclustering algorithms with 12 internal quality indices and two baselines (random score and
